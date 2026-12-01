@@ -1,0 +1,11 @@
+node_modules
+.env
+uploads/*
+!uploads/.gitkeep
+!uploads/stadion-utama.jpg
+!uploads/mini-soccer-a.jpg
+!uploads/futsal-indoor-a.jpg
+!uploads/voli-arena.jpg
+!uploads/tennis-court-a.jpg
+!uploads/padel-court-a.jpg
+!uploads/badminton-hall-a.jpg
